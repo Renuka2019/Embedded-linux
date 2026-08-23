@@ -23,7 +23,7 @@ These two can be built by Yocto **right now**.
 
 bash, busybox, openssh, coreutils, linux, …  
 
-Each has a **spec** and a `source.json` (where to download the public tarball).  
+Tarballs in `SOURCES/` are stored with **Git LFS** (the kernel is ~115 MB).  
 They are **not** copied from company CVS or from Red Hat customer portal.
 
 ## Do not change
