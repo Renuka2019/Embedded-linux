@@ -1,0 +1,7 @@
+# Tarballs are large; specs stay in git. Download later if needed.
+SOURCES/*.tar.gz
+SOURCES/*.tar.bz2
+SOURCES/*.tar.xz
+SOURCES/*.tgz
+SOURCES/*.zip
+!SOURCES/.gitkeep
