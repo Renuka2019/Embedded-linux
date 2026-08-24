@@ -1,9 +1,27 @@
 {
   "name": "less",
-  "version": "643",
-  "origin": "greenwoodsoftware (CentOS Stream less)",
-  "role": "admin",
-  "url": "https://www.greenwoodsoftware.com/less/less-643.tar.gz",
-  "tarball": "less-643.tar.gz",
-  "local": false
+  "srpm": "less-590-6.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/less-590-6.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "less.spec",
+  "extracted_sources": [
+    "less-394-time.patch",
+    "less-436-help.patch",
+    "less-436-manpage-add-old-bot-option.patch",
+    "less-458-less-filters-man.patch",
+    "less-458-lessecho-usage.patch",
+    "less-458-lesskey-usage.patch",
+    "less-458-old-bot-in-help.patch",
+    "less-475-fsync.patch",
+    "less-590-CVE-2022-46663.patch",
+    "less-590-CVE-2022-48624.patch",
+    "less-590-CVE-2024-32487.patch",
+    "less-590-fix_sast1.patch",
+    "less-590-fix_sast2.patch",
+    "less-590-fixhyperlink.patch",
+    "less-590.tar.gz",
+    "less.csh",
+    "less.sh",
+    "lesspipe.sh"
+  ]
 }

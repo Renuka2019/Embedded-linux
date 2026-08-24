@@ -1,9 +1,14 @@
 {
   "name": "which",
-  "version": "2.21",
-  "origin": "GNU (CentOS Stream which)",
-  "role": "shell-core",
-  "url": "https://ftp.gnu.org/gnu/which/which-2.21.tar.gz",
-  "tarball": "which-2.21.tar.gz",
-  "local": false
+  "srpm": "which-2.21-30.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/which-2.21-30.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "which.spec",
+  "extracted_sources": [
+    "which-2.21-coverity-fixes.patch",
+    "which-2.21-path_max.patch",
+    "which-2.21.tar.gz",
+    "which2.csh",
+    "which2.sh"
+  ]
 }

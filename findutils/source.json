@@ -1,9 +1,16 @@
 {
   "name": "findutils",
-  "version": "4.9.0",
-  "origin": "GNU (CentOS Stream findutils)",
-  "role": "shell-core",
-  "url": "https://ftp.gnu.org/gnu/findutils/findutils-4.9.0.tar.xz",
-  "tarball": "findutils-4.9.0.tar.xz",
-  "local": false
+  "srpm": "findutils-4.8.0-7.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/findutils-4.8.0-7.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "findutils.spec",
+  "extracted_sources": [
+    "findutils-4.4.2-xautofs.patch",
+    "findutils-4.5.13-warnings.patch",
+    "findutils-4.5.15-no-locate.patch",
+    "findutils-4.6.0-ignore_readdir_race-symlink_loop.patch",
+    "findutils-4.6.0-leaf-opt.patch",
+    "findutils-4.6.0-test-lock.patch",
+    "findutils-4.8.0.tar.xz"
+  ]
 }

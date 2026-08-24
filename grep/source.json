@@ -1,9 +1,17 @@
 {
   "name": "grep",
-  "version": "3.11",
-  "origin": "GNU (CentOS Stream grep)",
-  "role": "shell-core",
-  "url": "https://ftp.gnu.org/gnu/grep/grep-3.11.tar.xz",
-  "tarball": "grep-3.11.tar.xz",
-  "local": false
+  "srpm": "grep-3.6-5.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/grep-3.6-5.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "grep.spec",
+  "extracted_sources": [
+    "GREP_COLORS",
+    "colorgrep.csh",
+    "colorgrep.sh",
+    "grep-3.5-help-align.patch",
+    "grep-3.5-man-fix-gs.patch",
+    "grep-3.6-gnulib-c-stack-fix.patch",
+    "grep-3.6.tar.xz",
+    "grepconf.sh"
+  ]
 }

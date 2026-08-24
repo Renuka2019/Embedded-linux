@@ -1,9 +1,22 @@
 {
   "name": "tar",
-  "version": "1.35",
-  "origin": "GNU (CentOS Stream tar)",
-  "role": "shell-core",
-  "url": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz",
-  "tarball": "tar-1.35.tar.xz",
-  "local": false
+  "srpm": "tar-1.34-9.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/tar-1.34-9.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "tar.spec",
+  "extracted_sources": [
+    "tar-1.28-atime-rofs.patch",
+    "tar-1.28-document-exclude-mistakes.patch",
+    "tar-1.28-loneZeroWarning.patch",
+    "tar-1.28-vfatTruncate.patch",
+    "tar-1.29-wildcards.patch",
+    "tar-1.30-disk-read-error.patch",
+    "tar-1.30-padding-zeros.patch",
+    "tar-1.33-fix-capabilities-test.patch",
+    "tar-1.34-CVE-2022-48303.patch",
+    "tar-1.34-CVE-2025-45582.patch",
+    "tar-1.34-Warn-file-changed-as-we-read-it-less-often.patch",
+    "tar-1.34.tar.xz",
+    "tar-1.34.tar.xz.sig"
+  ]
 }

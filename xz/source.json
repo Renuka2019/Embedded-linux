@@ -1,9 +1,14 @@
 {
   "name": "xz",
-  "version": "5.4.6",
-  "origin": "tukaani (CentOS Stream xz)",
-  "role": "shell-core",
-  "url": "https://github.com/tukaani-project/xz/releases/download/v5.4.6/xz-5.4.6.tar.gz",
-  "tarball": "xz-5.4.6.tar.gz",
-  "local": false
+  "srpm": "xz-5.2.5-8.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/xz-5.2.5-8.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "xz.spec",
+  "extracted_sources": [
+    "colorxzgrep.csh",
+    "colorxzgrep.sh",
+    "xz-5.2.5-cve-2022-1271.patch",
+    "xz-5.2.5-enable_CET.patch",
+    "xz-5.2.5.tar.xz"
+  ]
 }

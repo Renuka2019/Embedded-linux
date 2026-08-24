@@ -1,9 +1,17 @@
 {
   "name": "iproute2",
-  "version": "6.6.0",
-  "origin": "kernel.org (CentOS Stream iproute)",
-  "role": "network",
-  "url": "https://www.kernel.org/pub/linux/utils/net/iproute2/iproute2-6.6.0.tar.xz",
-  "tarball": "iproute2-6.6.0.tar.xz",
-  "local": false
+  "srpm": "iproute-6.17.0-3.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/iproute-6.17.0-3.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "iproute.spec",
+  "extracted_sources": [
+    "0001-lib-Move-mnlg-to-lib-for-shared-use.patch",
+    "0002-lib-Add-str_to_bool-helper-function.patch",
+    "0003-uapi-import-dpll.h-from-last-sync-point.patch",
+    "0004-dpll-Add-dpll-command.patch",
+    "0005-iplink-hsr-add-protocol-version-to-print_opt-output.patch",
+    "README.etc",
+    "iproute2-6.17.0.tar.xz",
+    "rt_dsfield.deprecated"
+  ]
 }

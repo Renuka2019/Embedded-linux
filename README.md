@@ -23,7 +23,10 @@ These two can be built by Yocto **right now**.
 
 bash, busybox, openssh, coreutils, linux, …  
 
-Tarballs in `SOURCES/` are stored with **Git LFS** (the kernel is ~115 MB).  
+Each distro package is the **official public src.rpm** from CentOS Stream 9  
+(or EPEL/Fedora if it is not in Stream), extracted into `*.spec` + `SOURCES/`.  
+The `.src.rpm` itself is kept under `SRPMS/` (Git LFS).
+
 They are **not** copied from company CVS or from Red Hat customer portal.
 
 ## Do not change

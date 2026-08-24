@@ -1,9 +1,11 @@
 {
   "name": "readline",
-  "version": "8.2",
-  "origin": "GNU (CentOS Stream readline)",
-  "role": "lib",
-  "url": "https://ftp.gnu.org/gnu/readline/readline-8.2.tar.gz",
-  "tarball": "readline-8.2.tar.gz",
-  "local": false
+  "srpm": "readline-8.1-4.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/readline-8.1-4.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "readline.spec",
+  "extracted_sources": [
+    "readline-8.0-shlib.patch",
+    "readline-8.1.tar.gz"
+  ]
 }

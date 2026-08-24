@@ -1,9 +1,20 @@
 {
   "name": "procps-ng",
-  "version": "4.0.4",
-  "origin": "SourceForge (CentOS Stream procps-ng)",
-  "role": "admin",
-  "url": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.4.tar.xz/download",
-  "tarball": "procps-ng-4.0.4.tar.xz",
-  "local": false
+  "srpm": "procps-ng-3.3.17-9.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/procps-ng-3.3.17-9.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "procps-ng.spec",
+  "extracted_sources": [
+    "README.md",
+    "README.top",
+    "covscan_findings.patch",
+    "display-sig-unsafe.patch",
+    "free-new-used-calc.patch",
+    "pgrep-uid-gid-overflow-backport.patch",
+    "procps-ng-3.3.17.tar.xz",
+    "pwait-to-pidwait.patch",
+    "sysctl-print-dotted-keys-again.patch",
+    "sysctl-support-systemd-globs.patch",
+    "uptime-pretty-mod.patch"
+  ]
 }

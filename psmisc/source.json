@@ -1,9 +1,10 @@
 {
   "name": "psmisc",
-  "version": "23.6",
-  "origin": "SourceForge (CentOS Stream psmisc)",
-  "role": "admin",
-  "url": "https://sourceforge.net/projects/psmisc/files/psmisc/psmisc-23.6.tar.xz/download",
-  "tarball": "psmisc-23.6.tar.xz",
-  "local": false
+  "srpm": "psmisc-23.4-3.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/psmisc-23.4-3.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "psmisc.spec",
+  "extracted_sources": [
+    "psmisc-23.4.tar.xz"
+  ]
 }

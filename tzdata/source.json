@@ -1,9 +1,22 @@
 {
   "name": "tzdata",
-  "version": "2024b",
-  "origin": "IANA (CentOS Stream tzdata)",
-  "role": "admin",
-  "url": "https://data.iana.org/time-zones/releases/tzdata2024b.tar.gz",
-  "tarball": "tzdata2024b.tar.gz",
-  "local": false
+  "srpm": "tzdata-2026c-1.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/tzdata-2026c-1.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "tzdata.spec",
+  "extracted_sources": [
+    "0002-Fix-have-snprintf.patch",
+    "7090844.patch",
+    "7133138.patch",
+    "8051641.patch",
+    "ZoneTest.java",
+    "javazic-1.8-37392f2f5d59.tar.xz",
+    "javazic-fixup.patch",
+    "javazic-harden-links.patch",
+    "javazic.tar.gz",
+    "rebase-01.patch",
+    "rebase-02.patch",
+    "tzcode2026c.tar.gz",
+    "tzdata2026c.tar.gz"
+  ]
 }

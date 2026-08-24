@@ -1,9 +1,21 @@
 {
   "name": "e2fsprogs",
-  "version": "1.47.0",
-  "origin": "kernel.org (CentOS Stream e2fsprogs)",
-  "role": "admin",
-  "url": "https://mirrors.edge.kernel.org/pub/linux/kernel/people/tytso/e2fsprogs/v1.47.0/e2fsprogs-1.47.0.tar.gz",
-  "tarball": "e2fsprogs-1.47.0.tar.gz",
-  "local": false
+  "srpm": "e2fsprogs-1.46.5-8.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/e2fsprogs-1.46.5-8.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "e2fsprogs.spec",
+  "extracted_sources": [
+    "0001-Remove-local-PATH.patch",
+    "0002-man-Add-note-about-RHEL9-supported-features-and-moun.patch",
+    "0003-mke2fs.conf-Introduce-rhel6-rhel7-and-rhel8-fs_type.patch",
+    "e2fsprogs-1.46.5.tar.sign",
+    "e2fsprogs-1.46.5.tar.xz",
+    "e2fsprogs-1.46.6-Change-the-xattr-entry-hash-to-use-an-unsighed-char-.patch",
+    "e2fsprogs-1.47.1-ext2fs-make-sure-we-have-at-least-EXT2_FIRST_INO-1-i.patch",
+    "e2fsprogs-1.47.1-resize2fs-use-Direct-I-O-when-reading-the-superblock.patch",
+    "e2fsprogs-libext2fs-add-sanity-check-to-extent-manipulation.patch",
+    "signed_hash_image.gz",
+    "tytso-key.asc",
+    "unsigned_hash_image.gz"
+  ]
 }

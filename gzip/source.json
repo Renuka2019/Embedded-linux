@@ -1,9 +1,15 @@
 {
   "name": "gzip",
-  "version": "1.13",
-  "origin": "GNU (CentOS Stream gzip)",
-  "role": "shell-core",
-  "url": "https://ftp.gnu.org/gnu/gzip/gzip-1.13.tar.xz",
-  "tarball": "gzip-1.13.tar.xz",
-  "local": false
+  "srpm": "gzip-1.12-1.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/gzip-1.12-1.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "gzip.spec",
+  "extracted_sources": [
+    "colorzgrep.csh",
+    "colorzgrep.sh",
+    "fdl-1.3.txt",
+    "gnulib.patch",
+    "gzexe.patch",
+    "gzip-1.12.tar.xz"
+  ]
 }

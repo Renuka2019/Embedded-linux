@@ -1,9 +1,15 @@
 {
   "name": "wget",
-  "version": "1.21.4",
-  "origin": "GNU (CentOS Stream wget)",
-  "role": "network",
-  "url": "https://ftp.gnu.org/gnu/wget/wget-1.21.4.tar.gz",
-  "tarball": "wget-1.21.4.tar.gz",
-  "local": false
+  "srpm": "wget-1.21.1-8.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/AppStream/source/tree/Packages/wget-1.21.1-8.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "wget.spec",
+  "extracted_sources": [
+    "wget-1.17-path.patch",
+    "wget-1.21-CVE-2024-38428.patch",
+    "wget-1.21-metalink-man.patch",
+    "wget-1.21-segfault.patch",
+    "wget-1.21-strtol.patch",
+    "wget-1.21.1.tar.gz"
+  ]
 }

@@ -1,9 +1,13 @@
 {
   "name": "busybox",
-  "version": "1.36.1",
-  "origin": "busybox.net (Fedora/EPEL/CentOS also ship this)",
-  "role": "shell-core",
-  "url": "https://busybox.net/downloads/busybox-1.36.1.tar.bz2",
-  "tarball": "busybox-1.36.1.tar.bz2",
-  "local": false
+  "srpm": "busybox-1.35.0-2.el9.src.rpm",
+  "srpm_url": "https://dl.fedoraproject.org/pub/epel/9/Everything/source/tree/Packages/b/busybox-1.35.0-2.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "busybox.spec",
+  "extracted_sources": [
+    "busybox-1.31.1-stime-fix.patch",
+    "busybox-1.35.0.tar.bz2",
+    "busybox-petitboot.config",
+    "busybox-static.config"
+  ]
 }

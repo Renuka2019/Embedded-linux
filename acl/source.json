@@ -1,9 +1,12 @@
 {
   "name": "acl",
-  "version": "2.3.1",
-  "origin": "savannah (CentOS Stream acl)",
-  "role": "lib",
-  "url": "https://download.savannah.nongnu.org/releases/acl/acl-2.3.1.tar.xz",
-  "tarball": "acl-2.3.1.tar.xz",
-  "local": false
+  "srpm": "acl-2.4.0-2.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/acl-2.4.0-2.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "acl.spec",
+  "extracted_sources": [
+    "acl-2.4.0.tar.gz",
+    "acl-2.4.0.tar.gz.sig",
+    "agruen-key.gpg"
+  ]
 }

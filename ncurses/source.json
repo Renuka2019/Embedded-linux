@@ -1,9 +1,17 @@
 {
   "name": "ncurses",
-  "version": "6.4",
-  "origin": "GNU (CentOS Stream ncurses)",
-  "role": "lib",
-  "url": "https://ftp.gnu.org/gnu/ncurses/ncurses-6.4.tar.gz",
-  "tarball": "ncurses-6.4.tar.gz",
-  "local": false
+  "srpm": "ncurses-6.2-9.20210508.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/ncurses-6.2-9.20210508.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "ncurses.spec",
+  "extracted_sources": [
+    "dickey-invisible-island.txt",
+    "ncurses-6.2-20210508.tgz",
+    "ncurses-6.2-20210508.tgz.asc",
+    "ncurses-config.patch",
+    "ncurses-cve-2023-29491.patch",
+    "ncurses-kbs.patch",
+    "ncurses-libs.patch",
+    "ncurses-urxvt.patch"
+  ]
 }

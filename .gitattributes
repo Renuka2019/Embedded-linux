@@ -6,3 +6,6 @@
 **/SOURCES/*.tar.xz filter=lfs diff=lfs merge=lfs -text
 **/SOURCES/*.tgz filter=lfs diff=lfs merge=lfs -text
 **/SOURCES/*.zip filter=lfs diff=lfs merge=lfs -text
+**/SOURCES/*.sig filter=lfs diff=lfs merge=lfs -text
+**/SOURCES/*.gpg filter=lfs diff=lfs merge=lfs -text
+**/SRPMS/*.src.rpm filter=lfs diff=lfs merge=lfs -text
