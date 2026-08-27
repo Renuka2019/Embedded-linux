@@ -1,0 +1,26 @@
+{
+  "name": "ca-certificates",
+  "srpm": "ca-certificates-2026.2.90_v9.0.316-90.0.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/ca-certificates-2026.2.90_v9.0.316-90.0.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "ca-certificates.spec",
+  "extracted_sources": [
+    "README.edk2",
+    "README.etc",
+    "README.extr",
+    "README.java",
+    "README.openssl",
+    "README.pem",
+    "README.src",
+    "README.usr",
+    "ca-legacy",
+    "ca-legacy.8.txt",
+    "ca-legacy.conf",
+    "certdata.txt",
+    "certdata2pem.py",
+    "nssckbi.h",
+    "trust-fixes",
+    "update-ca-trust",
+    "update-ca-trust.8.txt"
+  ]
+}

@@ -23,6 +23,17 @@ These two can be built by Yocto **right now**.
 
 bash, busybox, openssh, coreutils, linux, …  
 
+Foundation runtime sources include:
+
+- `bzip2` — compression library and tools
+- `kmod` — kernel module utilities
+- `pam` — authentication framework and policy inputs
+- `ca-certificates` — system CA trust store
+
+These packages contain their public source RPM, unchanged spec, and extracted
+`SOURCES/`. They still require validated BitBake adapters before they can
+replace OpenEmbedded runtime providers in Rocket Linux.
+
 Each distro package is the **official public src.rpm** from CentOS Stream 9  
 (or EPEL/Fedora if it is not in Stream), extracted into `*.spec` + `SOURCES/`.  
 The `.src.rpm` itself is kept under `SRPMS/` (Git LFS).
