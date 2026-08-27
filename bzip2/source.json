@@ -1,0 +1,16 @@
+{
+  "name": "bzip2",
+  "srpm": "bzip2-1.0.8-9.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/bzip2-1.0.8-9.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "bzip2.spec",
+  "extracted_sources": [
+    "bzip2-1.0.8.tar.gz",
+    "bzip2-cflags.patch",
+    "bzip2-ldflags.patch",
+    "bzip2-out_of_bounds.patch",
+    "bzip2-saneso.patch",
+    "bzip2.pc",
+    "man_gzipdiff.patch"
+  ]
+}

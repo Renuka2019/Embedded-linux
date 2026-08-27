@@ -1,0 +1,13 @@
+{
+  "name": "kmod",
+  "srpm": "kmod-28-9.el9.src.rpm",
+  "srpm_url": "https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/kmod-28-9.el9.src.rpm",
+  "origin": "public CentOS Stream 9 / EPEL 9 / Fedora src.rpm",
+  "spec": "kmod.spec",
+  "extracted_sources": [
+    "depmod.conf.dist",
+    "kmod-28.tar.xz",
+    "man-rmmod-explain-why-modprobe-r-is-more-useful.patch",
+    "weak-modules"
+  ]
+}
